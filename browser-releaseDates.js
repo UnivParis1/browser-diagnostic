@@ -2,6 +2,30 @@ browser_releaseDates = {
 firefox: 
 [
   {
+    "cycle": "162",
+    "releaseDate": "2026-12-08",
+    "eol": "2027-01-12",
+    "latest": "162.0",
+    "latestReleaseDate": "2026-12-08",
+    "lts": false
+  },
+  {
+    "cycle": "161",
+    "releaseDate": "2026-11-24",
+    "eol": "2026-12-08",
+    "latest": "161.0.1",
+    "latestReleaseDate": "2026-12-02",
+    "lts": false
+  },
+  {
+    "cycle": "160",
+    "releaseDate": "2026-11-10",
+    "eol": "2026-11-24",
+    "latest": "160.0.1",
+    "latestReleaseDate": "2026-11-17",
+    "lts": false
+  },
+  {
     "cycle": "159",
     "releaseDate": "2026-10-27",
     "eol": "2026-11-10",
@@ -54,8 +78,8 @@ firefox:
     "lts": true,
     "releaseDate": "2026-07-21",
     "eol": false,
-    "latest": "153.6.0",
-    "latestReleaseDate": "2026-10-27"
+    "latest": "153.9.0",
+    "latestReleaseDate": "2026-12-08"
   },
   {
     "cycle": "152",
@@ -358,8 +382,8 @@ firefox:
     "lts": true,
     "releaseDate": "2023-07-04",
     "eol": "2027-03-31",
-    "latest": "115.44.0",
-    "latestReleaseDate": "2026-10-27"
+    "latest": "115.47.0",
+    "latestReleaseDate": "2026-12-08"
   },
   {
     "cycle": "114",
@@ -480,12 +504,214 @@ firefox:
     "eol": "2021-11-02",
     "latest": "78.15.0",
     "latestReleaseDate": "2021-10-05"
+  },
+  {
+    "cycle": "68",
+    "lts": true,
+    "releaseDate": "2019-07-09",
+    "eol": "2020-09-22",
+    "latest": "68.12.0",
+    "latestReleaseDate": "2020-08-25"
+  },
+  {
+    "cycle": "60",
+    "lts": true,
+    "releaseDate": "2018-05-09",
+    "eol": "2019-10-22",
+    "latest": "60.9.0",
+    "latestReleaseDate": "2019-09-03"
+  },
+  {
+    "cycle": "52",
+    "lts": true,
+    "releaseDate": "2017-03-07",
+    "eol": "2018-09-05",
+    "latest": "52.9.0",
+    "latestReleaseDate": "2018-06-26"
+  },
+  {
+    "cycle": "45",
+    "lts": true,
+    "releaseDate": "2016-03-08",
+    "eol": "2017-06-13",
+    "latest": "45.9.0",
+    "latestReleaseDate": "2017-04-19"
+  },
+  {
+    "cycle": "38",
+    "lts": true,
+    "releaseDate": "2015-05-12",
+    "eol": "2016-06-07",
+    "latest": "38.8.0",
+    "latestReleaseDate": "2016-04-26"
+  },
+  {
+    "cycle": "31",
+    "lts": true,
+    "releaseDate": "2014-07-22",
+    "eol": "2015-08-11",
+    "latest": "31.8.0",
+    "latestReleaseDate": "2015-07-02"
+  },
+  {
+    "cycle": "24",
+    "lts": true,
+    "releaseDate": "2013-09-17",
+    "eol": "2014-10-14",
+    "latest": "24.8.1",
+    "latestReleaseDate": "2014-09-24"
+  },
+  {
+    "cycle": "17",
+    "lts": true,
+    "releaseDate": "2012-11-20",
+    "eol": "2013-12-10",
+    "latest": "17.0.11",
+    "latestReleaseDate": "2013-11-15"
+  },
+  {
+    "cycle": "10",
+    "lts": true,
+    "releaseDate": "2012-01-31",
+    "eol": "2013-02-19",
+    "latest": "10.0.12",
+    "latestReleaseDate": "2013-01-08"
   }
 ]
 
 ,
 chrome: 
 [
+  {
+    "version": "160.0.8195.19",
+    "milestone": 160,
+    "date": "2026-12-9"
+  },
+  {
+    "version": "159.0.8154.59",
+    "milestone": 159,
+    "date": "2026-12-2"
+  },
+  {
+    "version": "159.0.8154.58",
+    "milestone": 159,
+    "date": "2026-12-2"
+  },
+  {
+    "version": "159.0.8154.34",
+    "milestone": 159,
+    "date": "2026-11-24"
+  },
+  {
+    "version": "159.0.8154.33",
+    "milestone": 159,
+    "date": "2026-11-24"
+  },
+  {
+    "version": "159.0.8154.13",
+    "milestone": 159,
+    "date": "2026-11-18"
+  },
+  {
+    "version": "158.0.8127.91",
+    "milestone": 158,
+    "date": "2026-12-1"
+  },
+  {
+    "version": "158.0.8127.90",
+    "milestone": 158,
+    "date": "2026-11-24"
+  },
+  {
+    "version": "158.0.8127.89",
+    "milestone": 158,
+    "date": "2026-11-23"
+  },
+  {
+    "version": "158.0.8127.88",
+    "milestone": 158,
+    "date": "2026-11-23"
+  },
+  {
+    "version": "158.0.8127.38",
+    "milestone": 158,
+    "date": "2026-11-23"
+  },
+  {
+    "version": "158.0.8127.37",
+    "milestone": 158,
+    "date": "2026-11-12"
+  },
+  {
+    "version": "158.0.8127.36",
+    "milestone": 158,
+    "date": "2026-11-12"
+  },
+  {
+    "version": "158.0.8127.18",
+    "milestone": 158,
+    "date": "2026-11-4"
+  },
+  {
+    "version": "158.0.8127.110",
+    "milestone": 158,
+    "date": "2026-12-9"
+  },
+  {
+    "version": "158.0.8127.109",
+    "milestone": 158,
+    "date": "2026-12-2"
+  },
+  {
+    "version": "158.0.8127.108",
+    "milestone": 158,
+    "date": "2026-12-1"
+  },
+  {
+    "version": "158.0.8127.107",
+    "milestone": 158,
+    "date": "2026-12-1"
+  },
+  {
+    "version": "157.0.8103.81",
+    "milestone": 157,
+    "date": "2026-11-18"
+  },
+  {
+    "version": "157.0.8103.80",
+    "milestone": 157,
+    "date": "2026-11-12"
+  },
+  {
+    "version": "157.0.8103.79",
+    "milestone": 157,
+    "date": "2026-11-11"
+  },
+  {
+    "version": "157.0.8103.78",
+    "milestone": 157,
+    "date": "2026-11-11"
+  },
+  {
+    "version": "157.0.8103.52",
+    "milestone": 157,
+    "date": "2026-11-11"
+  },
+  {
+    "version": "157.0.8103.51",
+    "milestone": 157,
+    "date": "2026-11-9"
+  },
+  {
+    "version": "157.0.8103.50",
+    "milestone": 157,
+    "date": "2026-11-9"
+  },
+  {
+    "version": "157.0.8103.40",
+    "milestone": 157,
+    "date": "2026-11-9"
+  },
   {
     "version": "157.0.8103.39",
     "milestone": 157,
@@ -510,6 +736,11 @@ chrome:
     "version": "157.0.8103.15",
     "milestone": 157,
     "date": "2026-10-22"
+  },
+  {
+    "version": "156.0.8078.82",
+    "milestone": 156,
+    "date": "2026-11-4"
   },
   {
     "version": "156.0.8078.81",
@@ -3418,6 +3649,18 @@ edge:
   {
     "date": "21-Jan-2021",
     "milestone": "88"
+  },
+  {
+    "date": "10-December-2026",
+    "milestone": "159"
+  },
+  {
+    "date": "19-November-2026",
+    "milestone": "158"
+  },
+  {
+    "date": "5-November-2026",
+    "milestone": "157"
   },
   {
     "date": "22-October-2026",
